@@ -25,6 +25,7 @@ all the leetcode code solutions that are solved
 | [1331-rank-transform-of-an-array](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1333-filter-restaurants-by-vegan-friendly-price-and-distance](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1333-filter-restaurants-by-vegan-friendly-price-and-distance/) | Medium |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1335-minimum-difficulty-of-a-job-schedule/) | Hard |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -45,6 +46,7 @@ all the leetcode code solutions that are solved
 | [1329-sort-the-matrix-diagonally](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1333-filter-restaurants-by-vegan-friendly-price-and-distance](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1333-filter-restaurants-by-vegan-friendly-price-and-distance/) | Medium |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -63,6 +65,7 @@ all the leetcode code solutions that are solved
 | ------- | ------- |
 | [1314-matrix-block-sum](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1314-matrix-block-sum/) | Medium |
 | [1329-sort-the-matrix-diagonally](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -79,4 +82,12 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1330-reverse-subarray-to-maximize-array-value](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1330-reverse-subarray-to-maximize-array-value/) | Hard |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 <!---LeetCode Topics End-->
