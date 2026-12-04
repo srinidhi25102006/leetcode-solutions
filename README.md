@@ -19,14 +19,17 @@ all the leetcode code solutions that are solved
 | [1313-decompress-run-length-encoded-list](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1313-decompress-run-length-encoded-list/) | Easy |
 | [1314-matrix-block-sum](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1314-matrix-block-sum/) | Medium |
 | [1324-print-words-vertically](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1324-print-words-vertically/) | Medium |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
