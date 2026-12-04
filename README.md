@@ -16,6 +16,7 @@ all the leetcode code solutions that are solved
 | ------- | ------- |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
+| [1313-decompress-run-length-encoded-list](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1313-decompress-run-length-encoded-list/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
