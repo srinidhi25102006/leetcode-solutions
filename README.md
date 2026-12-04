@@ -23,6 +23,7 @@ all the leetcode code solutions that are solved
 | [1329-sort-the-matrix-diagonally](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
 | [1330-reverse-subarray-to-maximize-array-value](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1330-reverse-subarray-to-maximize-array-value/) | Hard |
 | [1331-rank-transform-of-an-array](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1331-rank-transform-of-an-array/) | Easy |
+| [1333-filter-restaurants-by-vegan-friendly-price-and-distance](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1333-filter-restaurants-by-vegan-friendly-price-and-distance/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -41,6 +42,7 @@ all the leetcode code solutions that are solved
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1329-sort-the-matrix-diagonally](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1331-rank-transform-of-an-array/) | Easy |
+| [1333-filter-restaurants-by-vegan-friendly-price-and-distance](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1333-filter-restaurants-by-vegan-friendly-price-and-distance/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
