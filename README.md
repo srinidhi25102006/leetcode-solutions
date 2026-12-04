@@ -18,6 +18,7 @@ all the leetcode code solutions that are solved
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1313-decompress-run-length-encoded-list](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1313-decompress-run-length-encoded-list/) | Easy |
 | [1314-matrix-block-sum](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1314-matrix-block-sum/) | Medium |
+| [1324-print-words-vertically](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1324-print-words-vertically/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -51,4 +52,12 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1314-matrix-block-sum](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1314-matrix-block-sum/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1324-print-words-vertically](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1324-print-words-vertically/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1324-print-words-vertically](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1324-print-words-vertically/) | Medium |
 <!---LeetCode Topics End-->
