@@ -21,6 +21,7 @@ all the leetcode code solutions that are solved
 | [1324-print-words-vertically](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1324-print-words-vertically/) | Medium |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard |
 | [1329-sort-the-matrix-diagonally](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
+| [1330-reverse-subarray-to-maximize-array-value](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1330-reverse-subarray-to-maximize-array-value/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -31,6 +32,7 @@ all the leetcode code solutions that are solved
 | ------- | ------- |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard |
+| [1330-reverse-subarray-to-maximize-array-value](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1330-reverse-subarray-to-maximize-array-value/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -66,4 +68,8 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1324-print-words-vertically](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1324-print-words-vertically/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1330-reverse-subarray-to-maximize-array-value](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1330-reverse-subarray-to-maximize-array-value/) | Hard |
 <!---LeetCode Topics End-->
