@@ -26,6 +26,7 @@ all the leetcode code solutions that are solved
 | [1333-filter-restaurants-by-vegan-friendly-price-and-distance](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1333-filter-restaurants-by-vegan-friendly-price-and-distance/) | Medium |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1335-minimum-difficulty-of-a-job-schedule/) | Hard |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
+| [1338-reduce-array-size-to-the-half](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -38,6 +39,7 @@ all the leetcode code solutions that are solved
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard |
 | [1330-reverse-subarray-to-maximize-array-value](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1330-reverse-subarray-to-maximize-array-value/) | Hard |
+| [1338-reduce-array-size-to-the-half](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -47,11 +49,13 @@ all the leetcode code solutions that are solved
 | [1331-rank-transform-of-an-array](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1333-filter-restaurants-by-vegan-friendly-price-and-distance](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1333-filter-restaurants-by-vegan-friendly-price-and-distance/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
+| [1338-reduce-array-size-to-the-half](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1331-rank-transform-of-an-array/) | Easy |
+| [1338-reduce-array-size-to-the-half](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -90,4 +94,5 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
+| [1338-reduce-array-size-to-the-half](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 <!---LeetCode Topics End-->
