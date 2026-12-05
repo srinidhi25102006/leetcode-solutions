@@ -45,6 +45,7 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0242-valid-anagram](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1329-sort-the-matrix-diagonally](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
@@ -56,6 +57,7 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0242-valid-anagram](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1331-rank-transform-of-an-array/) | Easy |
@@ -82,6 +84,7 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0242-valid-anagram](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1324-print-words-vertically](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1324-print-words-vertically/) | Medium |
 ## Simulation
