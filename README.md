@@ -16,6 +16,7 @@ all the leetcode code solutions that are solved
 | ------- | ------- |
 | [0001-two-sum](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0049-group-anagrams](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1313-decompress-run-length-encoded-list](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1313-decompress-run-length-encoded-list/) | Easy |
@@ -67,10 +68,12 @@ all the leetcode code solutions that are solved
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -88,6 +91,7 @@ all the leetcode code solutions that are solved
 | [0049-group-anagrams](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0242-valid-anagram](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [1324-print-words-vertically](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1324-print-words-vertically/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -114,4 +118,24 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
+## Bellman–Ford Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
+## Floyd–Warshall Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 <!---LeetCode Topics End-->
