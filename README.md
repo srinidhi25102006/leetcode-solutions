@@ -100,10 +100,12 @@ all the leetcode code solutions that are solved
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0400-nth-digit](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0400-nth-digit/) | Medium |
 | [1330-reverse-subarray-to-maximize-array-value](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1330-reverse-subarray-to-maximize-array-value/) | Hard |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0400-nth-digit](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0400-nth-digit/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
