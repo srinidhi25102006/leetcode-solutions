@@ -70,11 +70,13 @@ all the leetcode code solutions that are solved
 | ------- | ------- |
 | [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
+| [2493-divide-nodes-into-the-maximum-number-of-groups](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2493-divide-nodes-into-the-maximum-number-of-groups/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
+| [2493-divide-nodes-into-the-maximum-number-of-groups](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2493-divide-nodes-into-the-maximum-number-of-groups/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -124,10 +126,12 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
+| [2493-divide-nodes-into-the-maximum-number-of-groups](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2493-divide-nodes-into-the-maximum-number-of-groups/) | Hard |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
+| [2493-divide-nodes-into-the-maximum-number-of-groups](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2493-divide-nodes-into-the-maximum-number-of-groups/) | Hard |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
