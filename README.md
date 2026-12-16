@@ -30,6 +30,7 @@ all the leetcode code solutions that are solved
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1335-minimum-difficulty-of-a-job-schedule/) | Hard |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1338-reduce-array-size-to-the-half](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
+| [2503-maximum-number-of-points-from-grid-queries](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2503-maximum-number-of-points-from-grid-queries/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -55,6 +56,7 @@ all the leetcode code solutions that are solved
 | [1333-filter-restaurants-by-vegan-friendly-price-and-distance](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1333-filter-restaurants-by-vegan-friendly-price-and-distance/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1338-reduce-array-size-to-the-half](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
+| [2503-maximum-number-of-points-from-grid-queries](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2503-maximum-number-of-points-from-grid-queries/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -71,6 +73,7 @@ all the leetcode code solutions that are solved
 | [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [2493-divide-nodes-into-the-maximum-number-of-groups](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2493-divide-nodes-into-the-maximum-number-of-groups/) | Hard |
+| [2503-maximum-number-of-points-from-grid-queries](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2503-maximum-number-of-points-from-grid-queries/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -83,6 +86,7 @@ all the leetcode code solutions that are solved
 | [1314-matrix-block-sum](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1314-matrix-block-sum/) | Medium |
 | [1329-sort-the-matrix-diagonally](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1329-sort-the-matrix-diagonally/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
+| [2503-maximum-number-of-points-from-grid-queries](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2503-maximum-number-of-points-from-grid-queries/) | Hard |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -114,6 +118,7 @@ all the leetcode code solutions that are solved
 | ------- | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1338-reduce-array-size-to-the-half](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
+| [2503-maximum-number-of-points-from-grid-queries](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2503-maximum-number-of-points-from-grid-queries/) | Hard |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -132,6 +137,7 @@ all the leetcode code solutions that are solved
 | ------- | ------- |
 | [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [2493-divide-nodes-into-the-maximum-number-of-groups](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2493-divide-nodes-into-the-maximum-number-of-groups/) | Hard |
+| [2503-maximum-number-of-points-from-grid-queries](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2503-maximum-number-of-points-from-grid-queries/) | Hard |
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -144,4 +150,8 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2503-maximum-number-of-points-from-grid-queries](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2503-maximum-number-of-points-from-grid-queries/) | Hard |
 <!---LeetCode Topics End-->
