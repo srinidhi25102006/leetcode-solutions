@@ -30,6 +30,7 @@ all the leetcode code solutions that are solved
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1335-minimum-difficulty-of-a-job-schedule/) | Hard |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1338-reduce-array-size-to-the-half](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2503-maximum-number-of-points-from-grid-queries/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -113,6 +114,7 @@ all the leetcode code solutions that are solved
 | ------- | ------- |
 | [0400-nth-digit](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0400-nth-digit/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -153,5 +155,14 @@ all the leetcode code solutions that are solved
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2503-maximum-number-of-points-from-grid-queries/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
 <!---LeetCode Topics End-->
