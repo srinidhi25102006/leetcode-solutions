@@ -32,6 +32,7 @@ all the leetcode code solutions that are solved
 | [1338-reduce-array-size-to-the-half](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2503-maximum-number-of-points-from-grid-queries/) | Hard |
+| [2865-beautiful-towers-i](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2865-beautiful-towers-i/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -161,8 +162,10 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
+| [2865-beautiful-towers-i](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2865-beautiful-towers-i/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
+| [2865-beautiful-towers-i](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2865-beautiful-towers-i/) | Medium |
 <!---LeetCode Topics End-->
