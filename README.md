@@ -17,6 +17,7 @@ all the leetcode code solutions that are solved
 | [0001-two-sum](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0056-merge-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0056-merge-intervals/) | Medium |
 | [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -53,6 +54,7 @@ all the leetcode code solutions that are solved
 | ------- | ------- |
 | [0015-3sum](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0056-merge-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0056-merge-intervals/) | Medium |
 | [0242-valid-anagram](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
@@ -180,4 +182,8 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0056-merge-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0056-merge-intervals/) | Medium |
 <!---LeetCode Topics End-->
