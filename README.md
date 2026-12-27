@@ -18,6 +18,7 @@ all the leetcode code solutions that are solved
 | [0015-3sum](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0056-merge-intervals/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -39,6 +40,7 @@ all the leetcode code solutions that are solved
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0152-maximum-product-subarray](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1335-minimum-difficulty-of-a-job-schedule/) | Hard |
