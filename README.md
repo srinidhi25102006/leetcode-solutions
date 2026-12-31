@@ -22,6 +22,7 @@ all the leetcode code solutions that are solved
 | [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0739-daily-temperatures](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1313-decompress-run-length-encoded-list](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1313-decompress-run-length-encoded-list/) | Easy |
 | [1314-matrix-block-sum](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1314-matrix-block-sum/) | Medium |
@@ -173,11 +174,13 @@ all the leetcode code solutions that are solved
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0739-daily-temperatures](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
 | [2865-beautiful-towers-i](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2865-beautiful-towers-i/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0739-daily-temperatures](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
 | [2865-beautiful-towers-i](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/2865-beautiful-towers-i/) | Medium |
 ## Sliding Window
