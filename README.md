@@ -49,6 +49,7 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
+| [0649-dota2-senate](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0649-dota2-senate/) | Medium |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1326-minimum-number-of-taps-to-open-to-water-a-garden/) | Hard |
 | [1330-reverse-subarray-to-maximize-array-value](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1330-reverse-subarray-to-maximize-array-value/) | Hard |
 | [1338-reduce-array-size-to-the-half](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1338-reduce-array-size-to-the-half/) | Medium |
@@ -112,6 +113,7 @@ all the leetcode code solutions that are solved
 | [0387-first-unique-character-in-a-string](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0649-dota2-senate](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0649-dota2-senate/) | Medium |
 | [1324-print-words-vertically](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1324-print-words-vertically/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -138,6 +140,7 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0649-dota2-senate](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0649-dota2-senate/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
