@@ -143,6 +143,7 @@ all the leetcode code solutions that are solved
 | [0387-first-unique-character-in-a-string](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0622-design-circular-queue](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [0649-dota2-senate](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0649-dota2-senate/) | Medium |
+| [0933-number-of-recent-calls](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0933-number-of-recent-calls/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -204,4 +205,9 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0622-design-circular-queue](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0622-design-circular-queue/) | Medium |
+| [0933-number-of-recent-calls](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0933-number-of-recent-calls/) | Easy |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0933-number-of-recent-calls](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0933-number-of-recent-calls/) | Easy |
 <!---LeetCode Topics End-->
