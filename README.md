@@ -22,6 +22,7 @@ all the leetcode code solutions that are solved
 | [0399-evaluate-division](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0399-evaluate-division/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0622-design-circular-queue](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [0739-daily-temperatures](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [1311-get-watched-videos-by-your-friends](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1311-get-watched-videos-by-your-friends/) | Medium |
 | [1313-decompress-run-length-encoded-list](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/1313-decompress-run-length-encoded-list/) | Easy |
@@ -140,6 +141,7 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0622-design-circular-queue](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [0649-dota2-senate](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0649-dota2-senate/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
@@ -194,4 +196,12 @@ all the leetcode code solutions that are solved
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0056-merge-intervals/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0622-design-circular-queue](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0622-design-circular-queue/) | Medium |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0622-design-circular-queue](https://github.com/srinidhi25102006/leetcode-solutions/tree/main/0622-design-circular-queue/) | Medium |
 <!---LeetCode Topics End-->
